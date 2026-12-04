@@ -22,3 +22,4 @@
     (reduce + priority)))
 
 (println (solve))
+
